@@ -1,0 +1,28 @@
+Date,Type,Category,Amount,Description
+2026-02-12 12:15:00,expense,food,45.5,Grocery shopping
+2026-02-12 19:00:00,expense,entertainment,60.0,Movie night
+2026-02-12 09:00:00,income,freelance,500.0,Web design project
+2026-02-12 14:45:00,expense,transport,20.0,Taxi fare
+2026-02-12 11:00:00,expense,utilities,120.0,Electricity bill
+2026-02-12 08:30:00,income,salary,2500.0,Monthly paycheck
+2026-02-12 13:20:00,expense,food,55.0,Restaurant lunch
+2026-02-12 10:00:00,expense,shopping,200.0,Clothes purchase
+2026-02-12 18:30:00,expense,entertainment,75.0,Concert ticket
+2026-02-12 09:00:00,income,bonus,300.0,Performance bonus
+2026-02-12 16:00:00,expense,transport,15.0,Bus pass
+2026-02-12 11:00:00,expense,utilities,95.0,Water bill
+2026-02-12 08:30:00,income,salary,2500.0,Monthly paycheck
+2026-02-12 12:00:00,expense,food,40.0,Grocery shopping
+2026-02-12 19:00:00,expense,entertainment,50.0,Streaming subscription
+2026-02-12 09:30:00,income,freelance,600.0,App development
+2026-02-12 14:00:00,expense,transport,25.0,Fuel refill
+2026-02-12 17:00:00,expense,shopping,150.0,Home decor
+2026-02-12 11:00:00,expense,utilities,110.0,Internet bill
+2026-02-12 08:30:00,income,salary,2500.0,Monthly paycheck
+2026-02-12 13:00:00,expense,food,65.0,Restaurant dinner
+2026-02-12 18:00:00,expense,entertainment,90.0,Theater play
+2026-02-12 09:00:00,income,bonus,400.0,Quarterly bonus
+2026-02-12 15:30:00,expense,transport,30.0,Train ticket
+,expense,Groceries,1500.0,Essentials
+,income,Education,10000.0,Scholorship
+2026-02-02,expense,Fee,5000.0,Exam Fee
